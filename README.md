@@ -1,9 +1,6 @@
 # AI_Intern_P2_DecodeLabs
 
 
-Here is a complete, professional `README.md` file tailored specifically for your basic classification model project. You can paste this directly into a `README.md` file in your repository:
-
-```markdown
 # 🌸 Iris Flower Classification Model
 
 A fundamental machine learning project that builds and evaluates a Decision Tree Classifier using `scikit-learn` to classify Iris flower species based on physical measurements.
